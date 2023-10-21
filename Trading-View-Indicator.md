@@ -47,7 +47,7 @@ The table will highlight the two closest ( one above and one below ) price level
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/f66c61fd-1165-42ef-ad28-5b76b301e4d9)
 
 
-# All Settings
+## All Settings
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/861e8aec-88cc-450d-9e20-6c3d9e60324e)
 
