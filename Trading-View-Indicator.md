@@ -39,7 +39,7 @@ Like the lines you can enable / disable certain types of levels from showing up 
 
 You can also adjust how the table is sorted. The levels can be shown in sorted order or grouped by type.
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/637d0459-6e2e-46cb-bad8-407abdb828f8) ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/66983be6-be10-4a64-8666-c20a23a917be) ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/65b85612-a2db-47bf-9cee-d78118b8b13a)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/637d0459-6e2e-46cb-bad8-407abdb828f8)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/66983be6-be10-4a64-8666-c20a23a917be)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/65b85612-a2db-47bf-9cee-d78118b8b13a)
 
  
 The table will highlight the two closest ( one above and one below ) price levels to the current stock price.
@@ -48,7 +48,7 @@ The table will highlight the two closest ( one above and one below ) price level
 
 By default the table shows a third column to the left for visually displaying how ranges like the POC and Gaps are linked. This can be turned off in the settings for a slimmer table.
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/52b30e80-553d-4f47-b30f-b344cbe0ac76)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/cff5a7e8-818f-4511-9db9-43d73a2b14ef)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/52b30e80-553d-4f47-b30f-b344cbe0ac76)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/cff5a7e8-818f-4511-9db9-43d73a2b14ef)
 
 
 
