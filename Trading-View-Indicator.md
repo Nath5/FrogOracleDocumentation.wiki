@@ -46,6 +46,11 @@ The table will highlight the two closest ( one above and one below ) price level
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/f66c61fd-1165-42ef-ad28-5b76b301e4d9)
 
+By default the table shows a third column to the left for visually displaying how ranges like the POC and Gaps are linked. This can be turned off in the settings for a slimmer table.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/52b30e80-553d-4f47-b30f-b344cbe0ac76)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/cff5a7e8-818f-4511-9db9-43d73a2b14ef)
+
+
 
 ## All Settings
 
