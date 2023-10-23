@@ -70,6 +70,6 @@ The script allows for users to setup alerts when support or resistance levels ar
 
 ## All Settings
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/861e8aec-88cc-450d-9e20-6c3d9e60324e)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/08e9b8eb-055c-4711-8dc1-64d07bb83a94)
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/6e396a20-d06d-4e11-a883-852538096c59)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/47d70776-da9e-495b-8c6a-192260820dd3)
