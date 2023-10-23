@@ -58,6 +58,14 @@ By default the table shows a third column to the left for visually displaying ho
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/52b30e80-553d-4f47-b30f-b344cbe0ac76)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/cff5a7e8-818f-4511-9db9-43d73a2b14ef)
 
+## Alerts
+
+The script allows for users to setup alerts when support or resistance levels are crossed. To do this:
+* Right click on your chart and select add alert.  
+* Select FO_SR in the condition field
+* Set and expiration if you want and then click create.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/63926648-b051-4453-8a0c-3746e54783fc)
 
 
 ## All Settings
