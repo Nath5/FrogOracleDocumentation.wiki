@@ -67,6 +67,11 @@ The script allows for users to setup alerts when support or resistance levels ar
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/63926648-b051-4453-8a0c-3746e54783fc)
 
+## Example Trades
+
+CVM 3 minute chart. Bought on the retest of volume support 1.32 / POC, scaled some at 1.86 you can see that there was a little pullback there.
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/936cb3b6-9eb4-4dab-ac10-eee5d1177a56)
+
 
 ## All Settings
 
