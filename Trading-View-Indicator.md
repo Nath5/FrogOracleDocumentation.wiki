@@ -69,7 +69,7 @@ The script allows for users to setup alerts when support or resistance levels ar
 
 ## Example Trades
 
-### CVM 3 Minutes Chart 2023/10/23 - 240 Day Analysis Period
+**CVM 3 Minutes Chart 2023/10/23 - 240 Day Analysis Period**
 
 Look at how the price reacts at each of the levels, pausing, breaking through, retesting and then continuing up until exhaustion. Using each of these lines as scale out points is a great strategy.
 
