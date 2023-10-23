@@ -69,9 +69,11 @@ The script allows for users to setup alerts when support or resistance levels ar
 
 ## Example Trades
 
-CVM 3 minute chart. Bought on the retest of volume support 1.32 / POC, scaled some at 1.86 you can see that there was a little pullback there.
+### CVM 3 Minutes Chart 2023/10/23 - 240 Day Analysis Period
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/936cb3b6-9eb4-4dab-ac10-eee5d1177a56)
+Look at how the price reacts at each of the levels, pausing, breaking through, retesting and then continuing up until exhaustion. Using each of these lines as scale out points is a great strategy.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/97b63724-3c5a-4c70-b9de-d16589c3ab6e)
 
 
 ## All Settings
