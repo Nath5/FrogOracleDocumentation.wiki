@@ -73,7 +73,7 @@ The script allows for users to setup alerts when support or resistance levels ar
 
 Look at how the price reacts at each of the levels, pausing, breaking through, retesting and then continuing up until exhaustion. Using each of these lines as scale out points is a great strategy.
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/97b63724-3c5a-4c70-b9de-d16589c3ab6e)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/a2df95a7-1310-42d2-a9c1-edf113e4c580)
 
 
 ## All Settings
