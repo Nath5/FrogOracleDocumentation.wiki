@@ -77,6 +77,12 @@ Look at how the price reacts at each of the levels, pausing, breaking through, r
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/a2df95a7-1310-42d2-a9c1-edf113e4c580)
 
+## Manual Levels
+
+If the automated dataset doesn't contain a ticker / timeframe you are interested in looking at you can use the FrogOracle discord / telegram bot to generate a block of text. This can be pasted into the indicator to display the lines on the chart. Note that these lines will persist if you switch tickers so you will need to disable before moving to the next chart.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/b89c4a6f-8198-469c-a2f7-e564d17d1e84)
+
 
 ## All Settings
 
