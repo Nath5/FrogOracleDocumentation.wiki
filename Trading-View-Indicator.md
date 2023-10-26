@@ -60,6 +60,9 @@ By default the table shows a third column to the left for visually displaying ho
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/52b30e80-553d-4f47-b30f-b344cbe0ac76)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/cff5a7e8-818f-4511-9db9-43d73a2b14ef)
 
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/3c02bf7e-b528-446e-9537-eacaa5f3ad65)
+
+
 ## Alerts
 
 The script allows for users to setup alerts when support or resistance levels are crossed. To do this:
