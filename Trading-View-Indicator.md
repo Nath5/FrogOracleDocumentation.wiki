@@ -84,6 +84,10 @@ Look at how the price reacts at each of the levels, pausing, breaking through, r
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/a2df95a7-1310-42d2-a9c1-edf113e4c580)
 
+**SPY 5 Minute Chart 2023/11/26 - 240 Day Analysis Period **
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/880b0aa5-935e-4d5a-949c-04c8cddc7c31)
+
 ## Manual Levels
 
 If the automated dataset doesn't contain a ticker / timeframe you are interested in looking at you can use the FrogOracle discord / telegram bot to generate a block of text. This can be pasted into the indicator to display the lines on the chart. Note that these lines will persist if you switch tickers so you will need to disable before moving to the next chart.
