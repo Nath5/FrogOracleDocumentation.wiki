@@ -60,6 +60,10 @@ By default the table shows a third column to the left for visually displaying ho
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/52b30e80-553d-4f47-b30f-b344cbe0ac76)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/cff5a7e8-818f-4511-9db9-43d73a2b14ef)
 
+In the settings you can set the max number of table levels you want to see. The indicator will center the levels around the current price and show "..." if there are more levels above or below that are being hidden.  Note that this will only apply if the sort order of the table is by price.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/be0fa76c-82b4-4679-a184-7b82e8fa4df6)
+
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/3c02bf7e-b528-446e-9537-eacaa5f3ad65)
 
 
