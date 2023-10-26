@@ -11,7 +11,7 @@ Currently the easiest way to get access is to join my [Pateron](https://www.patr
 Why is there a monthly fee? - Producing all the levels requires a lot of data and processing power, I have monthly costs to produce and host the data and this fee helps me cover the costs and continue to develop the indicator.
 
 ## 🔴 🔴Constraints 🔴 🔴
-* Currently only support small cap stocks with tickers starting with A through E (not all of E is covered). This will be expanded to most small cap tickers and the S&P 500 in the next 1-2 weeks.
+* Most small caps, the S&P 500 tickers and several indices are included. If you find a ticker you think should be included but isn't please let me know.
 * Levels will only be displayed on timeframes of 1 Day or lower.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/746bb99a-b90b-4b18-aaac-6d74f58c6981)
