@@ -97,6 +97,6 @@ If the automated dataset doesn't contain a ticker / timeframe you are interested
 
 ## All Settings
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/08e9b8eb-055c-4711-8dc1-64d07bb83a94)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/66028c39-9f7d-4d4a-8934-12a3095d54b0)
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/47d70776-da9e-495b-8c6a-192260820dd3)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/3ab87551-a324-4286-afeb-d5afb73fa6b0)
