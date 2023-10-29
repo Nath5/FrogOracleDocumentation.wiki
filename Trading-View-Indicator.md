@@ -43,6 +43,8 @@ By default there are 4 types of levels represented on the chart. These can be tu
 
 * Gap ( G 🟩 ): These ranges show areas of gaps in the price action which often act as magnets. Gaps like to be closed.
 
+* Psychological ( M 🟥 ): These levels are typically nice round increments that traders flock to. As such they often act as areas of support and resistance.
+
 ## Level Table
 
 The level table is another view of the price levels and can be configured interdependently from the lines on the chart.
