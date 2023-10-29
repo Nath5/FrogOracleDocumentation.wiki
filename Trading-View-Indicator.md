@@ -53,7 +53,7 @@ The level table is another view of the price levels and can be configured interd
 
 You can also adjust how the table is sorted. The levels can be shown in sorted order or grouped by type.
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/637d0459-6e2e-46cb-bad8-407abdb828f8)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/66983be6-be10-4a64-8666-c20a23a917be)     ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/65b85612-a2db-47bf-9cee-d78118b8b13a)
+ ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/66983be6-be10-4a64-8666-c20a23a917be)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/65b85612-a2db-47bf-9cee-d78118b8b13a)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/637d0459-6e2e-46cb-bad8-407abdb828f8)    
  
 The table will highlight the two closest ( one above and one below ) price levels to the current stock price.
 
