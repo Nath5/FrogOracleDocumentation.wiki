@@ -24,6 +24,10 @@ You can select as many of the periods as you want. The indicator will automatica
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d795e71b-125c-41cd-8b56-1c0acf509b2d)
 
+To help identify which options encompasses the portion of the chart you wish to analyze you can turn on the "Show Bar Cutoff On Chart" option in the settings.  This will display labels on the chart at each bar length as seen in the screenshot below:
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/86461e03-2a9d-4aed-b7ad-7744fd4423b1)
+
 
 ## Types of Lines 
 
