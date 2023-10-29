@@ -94,6 +94,13 @@ If the automated dataset doesn't contain a ticker / timeframe you are interested
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/b89c4a6f-8198-469c-a2f7-e564d17d1e84)
 
+## FAQ
+
+* I see levels which which are higher or lower than any price on the chart in the timeframe being analyzed.
+    * This can be caused by two things. 1. The price data the FrogOracle is using to generate the prices is incorrect. In this case please contact me with the ticker and a screenshot so I can forward the issue to the data provider. 2. TradingView is missing some data. This is actually fairly common in premarket / afterhours for certain thinly traded stocks. Checking with another broker like ToS or IBKR will often show the missing price data. See screenshots below for an example of number 2. The first screenshot shows levels above the highest price. The second screenshot shows the intraday tradingview data which doesn't reach the highlines. Screenshot 3 shows ToS and has the full dataset that the FrogOracle is deriving levels from.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/205ea614-4496-448a-bbf5-f00a09f5d33e)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ce6a4e83-6ce1-4772-a554-4546dc1d84c2)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/8890bbf9-eeb9-442e-a2ea-e74bf951089d)
+
 
 ## All Settings
 
