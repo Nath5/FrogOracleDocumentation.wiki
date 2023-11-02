@@ -28,7 +28,6 @@ To help identify which options encompasses the portion of the chart you wish to 
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/86461e03-2a9d-4aed-b7ad-7744fd4423b1)
 
-
 ## Types of Lines 
 
 By default there are 4 types of levels represented on the chart. These can be turned off and on individually in the settings. For example if you didn't want to see the POC because you are already using another volume profile type indicator you could disable just that level from the settings. Each type of level is defined below.
@@ -43,8 +42,9 @@ By default there are 4 types of levels represented on the chart. These can be tu
 
 * Psychological ( M 🟥 ): Disabled By Default. These levels are typically nice round increments that traders flock to. As such they often act as areas of support and resistance.
 
-
 Enabling "Use Table Settings for Chart Lines" will link the level lines to what is displayed in the table. This can be used to limit how many lines are displayed focusing on just those around the current price action.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/7b159172-777f-414f-a38d-4a487e9db65d)
 
 ## Level Table
 
@@ -52,7 +52,6 @@ The level table is another view of the price levels and can be configured interd
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/f9f013b9-3752-49da-8b98-6808fa904b77) 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/9e6f2fb1-2a20-4455-b611-e33bdf462053)
-
 
 You can also adjust how the table is sorted. The levels can be shown in sorted order or grouped by type.
 
