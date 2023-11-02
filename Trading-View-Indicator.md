@@ -43,6 +43,9 @@ By default there are 4 types of levels represented on the chart. These can be tu
 
 * Psychological ( M 🟥 ): Disabled By Default. These levels are typically nice round increments that traders flock to. As such they often act as areas of support and resistance.
 
+
+Enabling "Use Table Settings for Chart Lines" will link the level lines to what is displayed in the table. This can be used to limit how many lines are displayed focusing on just those around the current price action.
+
 ## Level Table
 
 The level table is another view of the price levels and can be configured interdependently from the lines on the chart. Like the lines you can enable / disable certain types of levels from showing up in the table and adjust its position on the chart.
