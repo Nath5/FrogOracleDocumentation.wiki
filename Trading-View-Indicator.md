@@ -8,6 +8,12 @@ It takes a lot of time to figure out the critical levels on a chart. When trying
 ## How To Get Access
 Access to the indicator can be done by joining my [Pateron](https://www.patreon.com/FrogOracle). Once you have joined and sent me your TradingView username I will add you to the indicator and you will be able to add it to your chart from [Here](https://www.tradingview.com/script/XqaN7T1E-FrogOracle-Support-Resistance-Levels-Beta/).  
 
+If you join the free tier you can message me for a 1 week trial. 
+
+Joining the Paid Tier will get you full access:
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/bf7e329a-401f-4678-88da-6cc6f9e03bef)
+
 Make sure to click "Add to favorite indicators"
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/dbce5ead-6d11-43cb-acb4-2e9278b04195)
