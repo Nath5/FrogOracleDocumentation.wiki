@@ -8,6 +8,24 @@ It takes a lot of time to figure out the critical levels on a chart. When trying
 ## How To Get Access
 Access to the indicator can be done by joining my [Pateron](https://www.patreon.com/FrogOracle). Once you have joined and sent me your TradingView username I will add you to the indicator and you will be able to add it to your chart from [Here](https://www.tradingview.com/script/XqaN7T1E-FrogOracle-Support-Resistance-Levels-Beta/).  
 
+Make sure to click "Add to favorite indicators"
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/dbce5ead-6d11-43cb-acb4-2e9278b04195)
+
+Back in TradingView click on the indicators button:
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/77fd78aa-5699-4cdc-bfcd-d20813b29b40)
+
+Go down to "Invite-only scripts" on the left
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4d7142a6-b6f9-4c59-a411-e6c8fcfbd21b)
+
+Find "FrogOracle Support Resistance Levels" and click to add to your chart:
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/423fa445-dfbd-49ae-b9e3-c456e7524042)
+
+
+
 ## Constraints 🔴 🔴
 * Most small caps, the S&P 500 tickers and several indices are included. If you find a ticker you think should be included but isn't please let me know.
 * Levels will only be displayed on TimeFrames of 1 Day or lower.
