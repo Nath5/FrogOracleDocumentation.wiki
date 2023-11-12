@@ -7,4 +7,17 @@ The FrogOracle Discord bot exposes multiple "/" commands which uses can execute 
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ff99c280-7ccd-4b5b-826a-dbe32d34b71d)
 
-* /sr Ticker Days - This command will compute support and resistance levels as well as a deep dive into lots of information for the provided stock and create a webpage with the chart and all the aggregating information. See 
+* /sr Ticker Days - This command will compute support and resistance levels as well as a deep dive into lots of information for the provided stock and create a webpage with the chart and all the aggregating information. See [Stock Info Pages](https://github.com/Nath5/FrogOracleDocumentation/wiki/Stock-Info-Page)
+
+* /sym Ticker - Searches for other companies that often more together with the provided ticker or have similar company descriptions.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4ce185a1-c6c4-4a03-896a-698cc3c9dc73)
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/8c94992c-f714-4278-98f8-c59b3c2d68cd)
+
+* /search KEY WORDS - The search command searches through the FrogOracles database of tickers and extracts those that match the provided query and float.  You can use "|" to look for keyword A or B and "&" to require A & B as seen the example below:
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/dfbf89ac-2894-4615-806e-58be05f400be)
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d1a9e0ab-911c-402b-9b8b-0cf2d7a74ae1)
+
