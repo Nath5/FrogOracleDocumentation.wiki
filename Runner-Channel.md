@@ -1,0 +1,3 @@
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/61102a77-c9ad-4f3e-91b3-3558846ba3ae)
+
+The runners channel posts tickers that have been identified by the FrogOracle scans as making or about to make a large move. These do not always continue to run but can often be used to find runners early.  In addition to mentioning the ticker the bot will follow up with possible sympathy plays. 
