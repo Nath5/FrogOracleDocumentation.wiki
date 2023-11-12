@@ -2,7 +2,10 @@
 
 This page pulls together many small cap tickers which fall into different categories. Once you have determined what category of plays is current hot in the market you can use the Idea Board to focus in on those setups.  If Reverse Splits are hot you can quickly come to the idea board and get that list.
 
+`Clicking on a ticker in the table will take you to a levels page where you can see the relevant support and resistance levels.`
+
 Below are the current categories of tickers that the Small Cap Idea Board aggregates.
+
 `If there are categories you think are missing please reach out and I will work to add them.`
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/b6737131-4afe-449f-b981-f46ced4d8c3a)
