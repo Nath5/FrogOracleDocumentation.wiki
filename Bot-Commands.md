@@ -15,7 +15,7 @@ The FrogOracle Discord bot exposes multiple "/" commands which uses can execute 
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/8c94992c-f714-4278-98f8-c59b3c2d68cd)
 
-* /search KEY WORDS - The search command searches through the FrogOracles database of tickers and extracts those that match the provided query and float.  You can use "|" to look for keyword A or B and "&" to require A & B as seen the example below:
+* /search KEY WORDS - The search command searches through the FrogOracles database of tickers and extracts those that match the provided query and float.  You can use "|" to look for keyword A or B and "&" to require A & B as seen the example below. You can not use spaces for multiple words. There must be a "&"  in between. If you wanted to search "crypto currency" you would use "crypto & currency".
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/dfbf89ac-2894-4615-806e-58be05f400be)
 
