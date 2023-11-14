@@ -34,7 +34,7 @@ Find "FrogOracle Support Resistance Levels" and click to add to your chart:
 
 ## Constraints 🔴 🔴
 * Most small caps, the S&P 500 tickers and several indices are included. If you find a ticker you think should be included but isn't please let me know.
-* Levels will only be displayed on TimeFrames of 1 Day down to 15 minutes, below 15 minutes some lines may be shown but others might be missing.
+* Levels will only be displayed on TimeFrames of 1 Day down to 5 minutes, below 5 minutes some lines may be shown but others might be missing.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/746bb99a-b90b-4b18-aaac-6d74f58c6981)
 
