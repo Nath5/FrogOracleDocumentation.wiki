@@ -27,9 +27,9 @@ The FrogOracle Discord bot exposes multiple "/" commands which uses can execute 
 
 Clicking one of the buttons will search for that pattern.
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95ebd1a2-a9cb-4f34-a7ce-13b3fdaa03b9)
-
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/67705588-35cf-4011-9858-a06931d3a38b)
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95ebd1a2-a9cb-4f34-a7ce-13b3fdaa03b9)
 
 
 
