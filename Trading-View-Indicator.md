@@ -148,6 +148,11 @@ If the automated dataset doesn't contain a ticker / timeframe you are interested
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/205ea614-4496-448a-bbf5-f00a09f5d33e)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ce6a4e83-6ce1-4772-a554-4546dc1d84c2)![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/8890bbf9-eeb9-442e-a2ea-e74bf951089d)
 
+* I don't see any levels
+    * This is normally caused by this ticker not being supported by the tool.  If you see the red exclamation point and when clicking it it looks like the below picture that is likely the case.  If there is a ticker you would like added please reach out.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/afcaea22-fd5a-4899-9259-038e69c207cd)
+ 
 
 ## All Settings
 
