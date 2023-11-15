@@ -21,3 +21,15 @@ The FrogOracle Discord bot exposes multiple "/" commands which uses can execute 
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d1a9e0ab-911c-402b-9b8b-0cf2d7a74ae1)
 
+* /screen - Pulls data from online sources providing a list of tickers that fit different candle stick patterns. The data updates throughout the day.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/63008cf4-1ce2-43c4-8bc0-0855cff450cb)
+
+Clicking one of the buttons will search for that pattern.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95ebd1a2-a9cb-4f34-a7ce-13b3fdaa03b9)
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/67705588-35cf-4011-9858-a06931d3a38b)
+
+
+
