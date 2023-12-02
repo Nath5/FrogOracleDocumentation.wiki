@@ -77,6 +77,8 @@ By default there are 4 types of levels represented on the chart. These can be tu
 
 * Psychological ( M 🟥 ): Disabled By Default. These levels are typically nice round increments that traders flock to. As such they often act as areas of support and resistance.
 
+* Previous Day ( PD ): Displays the previous days High, Low and Close on the chart and table.
+
 Enabling "Use Table Settings for Chart Lines" will link the level lines to what is displayed in the table. This can be used to limit how many lines are displayed focusing on just those around the current price action.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/7b159172-777f-414f-a38d-4a487e9db65d)
