@@ -31,5 +31,9 @@ Clicking one of the buttons will search for that pattern.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95ebd1a2-a9cb-4f34-a7ce-13b3fdaa03b9)
 
+* /borrow Ticker - Pulls the latest borrow rate information about the provided ticker.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/9a5e2fcc-09ec-40c5-b36f-87558c261d6a)
+
 
 
