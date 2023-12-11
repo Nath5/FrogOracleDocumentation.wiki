@@ -3,22 +3,22 @@ The FrogOracle Discord bot exposes multiple "/" commands which uses can execute 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ef2f643f-93b1-42a1-90fe-3e55f700a20c)
 
 
-### /levels Ticker Days
+### /levels {TICKER} {DAYS}
 This command will compute support and resistance levels for the provided stock and create a webpage with the chart and some basic company overview information. 
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ff99c280-7ccd-4b5b-826a-dbe32d34b71d)
 
-### /sr Ticker Days
+### /sr {TICKER} {DAYS}
 This command will compute support and resistance levels as well as a deep dive into lots of information for the provided stock and create a webpage with the chart and all the aggregating information. See [Stock Info Pages](https://github.com/Nath5/FrogOracleDocumentation/wiki/Stock-Info-Page)
 
-### /sym Ticker
+### /sym {TICKER}
 Searches for other companies that often more together with the provided ticker or have similar company descriptions.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4ce185a1-c6c4-4a03-896a-698cc3c9dc73)
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/8c94992c-f714-4278-98f8-c59b3c2d68cd)
 
-### /search KEYWORDS
+### /search {KEYWORDS}
 The search command searches through the FrogOracles database of tickers and extracts those that match the provided query and float.  You can use "|" to look for keyword A or B and "&" to require A & B as seen the example below. You can not use spaces for multiple words. There must be a "&"  in between. If you wanted to search "crypto currency" you would use "crypto & currency".
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/dfbf89ac-2894-4615-806e-58be05f400be)
@@ -36,17 +36,17 @@ Clicking one of the buttons will search for that pattern.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95ebd1a2-a9cb-4f34-a7ce-13b3fdaa03b9)
 
-### /borrow Ticker
+### /borrow {TICKER}
 Pulls the latest borrow rate information about the provided ticker.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/9a5e2fcc-09ec-40c5-b36f-87558c261d6a)
 
-### /cash Ticker
+### /cash {TICKER}
 Pulls the current run rate ( available cash ) for the provided ticker.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4b08b273-c5d9-4931-9de5-05f35f7d51df)
 
-### /trend Ticker
+### /trend {TICKER}
 Checks if the ticker is in the top 100 ST trending tickers.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/5baddde1-8eef-4117-a4dd-2a1d3ff104c9)
