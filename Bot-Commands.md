@@ -35,5 +35,13 @@ Clicking one of the buttons will search for that pattern.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/9a5e2fcc-09ec-40c5-b36f-87558c261d6a)
 
+* /cash Ticker - Pulls the current run rate ( available cash ) for the provided ticker.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4b08b273-c5d9-4931-9de5-05f35f7d51df)
+
+* /trend Ticker - Checks if the ticker is in the top 100 ST trending tickers.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/5baddde1-8eef-4117-a4dd-2a1d3ff104c9)
+
 
 
