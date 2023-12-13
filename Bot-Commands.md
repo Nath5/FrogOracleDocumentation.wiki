@@ -51,5 +51,20 @@ Checks if the ticker is in the top 100 ST trending tickers.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/5baddde1-8eef-4117-a4dd-2a1d3ff104c9)
 
+### /fin {TICKER}
+Pulls basic information from finviz about the provided ticker.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/c43c5896-1a4f-45dc-bde6-093cf257d91d)
+
+### /fin_futures
+Pulls futures data from finviz.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d0d8a5a9-01cc-4281-acb1-34ffe0db1b42)
+
+### /fin_movers
+Pulls the top gainers and losers from finviz.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d6fdb676-1d36-4b95-b3c0-39634f25dee4)
+
 
 
