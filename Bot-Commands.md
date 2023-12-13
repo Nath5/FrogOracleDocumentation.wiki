@@ -49,7 +49,7 @@ Pulls the current run rate ( available cash ) for the provided ticker.
 ### /trend {TICKER}
 Checks if the ticker is in the top 100 ST trending tickers.
 
-![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/5baddde1-8eef-4117-a4dd-2a1d3ff104c9)
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/edeb5f8e-1966-447a-8e98-88f2e7e33c30)
 
 ### /fin {TICKER}
 Pulls basic information from finviz about the provided ticker.
