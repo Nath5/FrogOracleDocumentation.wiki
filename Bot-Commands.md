@@ -44,6 +44,9 @@ Pulls the latest borrow rate information about the provided ticker.
 ### /cash {TICKER}
 Pulls the current run rate ( available cash ) for the provided ticker.
 
+### /float {TICKER}
+Pulls the current float for the provided ticker.
+
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4b08b273-c5d9-4931-9de5-05f35f7d51df)
 
 ### /trend {TICKER}
