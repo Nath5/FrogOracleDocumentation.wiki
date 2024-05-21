@@ -69,5 +69,15 @@ Pulls the top gainers and losers from finviz.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d6fdb676-1d36-4b95-b3c0-39634f25dee4)
 
+### /compliance {TICKER}
+Pulls compliance violations for the provided ticker.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/f2354ac1-aeff-4ad8-bff0-d9bf5f33cd69)
+
+### /fil {TICKER} {DAYS} {ALL}
+Pulls SEC filings for the provided ticker over the last DAYS days. If the ALL parameter is set to true it pulls all filings types if false it will only pull those related to offerings.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/e00e62d0-ae74-4ae7-8bf0-cfddf7c98d03)
+
 
 
