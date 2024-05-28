@@ -84,4 +84,8 @@ Checks if there are any compliance issues for the provided ticker.
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95b82f98-17fe-4e9c-ace3-330f91ccf4c9)
 
+### /insider {TICKER} {HOWMANY}
+Retrieves up to "HOWMANY" recent insider Buys / Sells for the provided ticker.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/c198354c-56b9-4487-b8dc-476ef56c8966)
 
