@@ -53,15 +53,6 @@ Pulls SEC filings for the provided ticker over the last DAYS days. If the ALL pa
 
 <p align="center"><img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/e00e62d0-ae74-4ae7-8bf0-cfddf7c98d03" width="600"></p>
 
-## Compliance
-```sh
-/compliance {TICKER}
-```
-
-Checks if there are any compliance issues for the provided ticker.
-
-<p align="center"><img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95b82f98-17fe-4e9c-ace3-330f91ccf4c9" width="600"></p>
-
 ## Insider Transactions
 ```sh
 /insider {TICKER} {HOWMANY}
