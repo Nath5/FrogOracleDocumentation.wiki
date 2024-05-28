@@ -1,4 +1,4 @@
-The FrogOracle Discord bot exposes multiple "/" commands which uses can execute at any time.
+The FrogOracle Discord bot exposes multiple "/" commands which users can execute on demand.
 
 <p align="center"><img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ef2f643f-93b1-42a1-90fe-3e55f700a20c" width="600"></p>
 <br><br>
