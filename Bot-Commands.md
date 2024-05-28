@@ -3,19 +3,31 @@ The FrogOracle Discord bot exposes multiple "/" commands which uses can execute 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ef2f643f-93b1-42a1-90fe-3e55f700a20c" width="600">
 
 
-### /levels {TICKER} {DAYS}
+### Support / Resistance Levels
+```sh
+/levels {TICKER} {DAYS}
+```
+
 This command will compute support and resistance levels for the provided stock and create a webpage with the chart and some basic company overview information. 
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/ff99c280-7ccd-4b5b-826a-dbe32d34b71d" width="600">
 
 ***
 
-### /sr {TICKER} {DAYS}
+### Full Stock Overview Page
+```sh
+/sr {TICKER} {DAYS}
+```
+
 This command will compute support and resistance levels as well as a deep dive into lots of information for the provided stock and create a webpage with the chart and all the aggregating information. See [Stock Info Pages](https://github.com/Nath5/FrogOracleDocumentation/wiki/Stock-Info-Page" width="600">
 
 ***
 
-### /sym {TICKER}
+### Sympathy Page
+```sh
+/sym {TICKER}
+```
+
 Searches for other companies that often more together with the provided ticker or have similar company descriptions.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4ce185a1-c6c4-4a03-896a-698cc3c9dc73" width="600">
@@ -24,7 +36,11 @@ Searches for other companies that often more together with the provided ticker o
 
 ***
 
-### /search {KEYWORDS}
+### Keyword Search
+```sh
+/search {KEYWORDS}
+```
+
 The search command searches through the FrogOracles database of tickers and extracts those that match the provided query and float.  You can use "|" to look for keyword A or B and "&" to require A & B as seen the example below. You can not use spaces for multiple words. There must be a "&"  in between. If you wanted to search "crypto currency" you would use "crypto & currency".
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/dfbf89ac-2894-4615-806e-58be05f400be" width="600">
@@ -33,7 +49,11 @@ The search command searches through the FrogOracles database of tickers and extr
 
 ***
 
-### /screen
+### Pattern Screener 
+```sh
+/screen
+```
+
 Pulls data from online sources providing a list of tickers that fit different candle stick patterns. The data updates throughout the day.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/63008cf4-1ce2-43c4-8bc0-0855cff450cb" width="600">
@@ -46,75 +66,119 @@ Clicking one of the buttons will search for that pattern.
 
 ***
 
-### /borrow {TICKER}
+### Borrow Rate Info
+```sh
+/borrow {TICKER}
+```
+
 Pulls the latest borrow rate information about the provided ticker.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/9a5e2fcc-09ec-40c5-b36f-87558c261d6a" width="600">
 
 ***
 
-### /cash {TICKER}
+### Available Cash
+```sh
+/cash {TICKER}
+```
+
 Pulls the current run rate ( available cash ) for the provided ticker.
 
 ***
 
-### /float {TICKER}
+### Current Float
+```sh
+/float {TICKER}
+```
+
 Pulls the current float for the provided ticker.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/4b08b273-c5d9-4931-9de5-05f35f7d51df" width="600">
 
 ***
 
-### /trend {TICKER}
+### Trending Ticker
+```sh
+/trend {TICKER}
+```
+
 Checks if the ticker is in the top 100 ST trending tickers.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/edeb5f8e-1966-447a-8e98-88f2e7e33c30" width="600">
 
 ***
 
-### /fin {TICKER}
+### Finviz Info
+```sh
+/fin {TICKER}
+```
+
 Pulls basic information from finviz about the provided ticker.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/c43c5896-1a4f-45dc-bde6-093cf257d91d" width="600">
 
 ***
 
-### /fin_futures
+### Futures Status
+```sh
+/fin_futures
+```
+
 Pulls futures data from finviz.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d0d8a5a9-01cc-4281-acb1-34ffe0db1b42" width="600">
 
 ***
 
-### /fin_movers
+### Finviz Movers
+```sh
+/fin_movers
+```
+
 Pulls the top gainers and losers from finviz.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/d6fdb676-1d36-4b95-b3c0-39634f25dee4" width="600">
 
 ***
 
-### /compliance {TICKER}
+### Compliance Details
+```sh
+/compliance {TICKER}
+```
+
 Pulls compliance violations for the provided ticker.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/f2354ac1-aeff-4ad8-bff0-d9bf5f33cd69" width="600">
 
 ***
 
-### /fil {TICKER} {DAYS} {ALL}
+### SEC Filings
+```sh
+/fil {TICKER} {DAYS} {ALL}
+```
+
 Pulls SEC filings for the provided ticker over the last DAYS days. If the ALL parameter is set to true it pulls all filings types if false it will only pull those related to offerings.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/e00e62d0-ae74-4ae7-8bf0-cfddf7c98d03" width="600">
 
 ***
 
-### /compliance {TICKER}
+### Compliance
+```sh
+/compliance {TICKER}
+```
+
 Checks if there are any compliance issues for the provided ticker.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95b82f98-17fe-4e9c-ace3-330f91ccf4c9" width="600">
 
 ***
 
-### /insider {TICKER} {HOWMANY}
+### Insider Transactions
+```sh
+/insider {TICKER} {HOWMANY}
+```
+
 Retrieves up to "HOWMANY" recent insider Buys / Sells for the provided ticker.
 
 <img src="https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/c198354c-56b9-4487-b8dc-476ef56c8966" width="600">
