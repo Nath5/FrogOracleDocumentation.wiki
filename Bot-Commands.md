@@ -22,7 +22,7 @@ This command will compute support and resistance levels for the provided stock a
 /sr {TICKER} {DAYS}
 ```
 
-This command will compute support and resistance levels as well as a deep dive into lots of information for the provided stock and create a webpage with the chart and all the aggregating information. See [Stock Info Pages](https://github.com/Nath5/FrogOracleDocumentation/wiki/Stock-Info-Page" width="600">
+This command will compute support and resistance levels as well as a deep dive into lots of information for the provided stock and create a webpage with the chart and all the aggregating information. See [Stock Info Pages](https://github.com/Nath5/FrogOracleDocumentation/wiki/Stock-Info-Page")
 
 ## Sympathy Page
 ```sh
