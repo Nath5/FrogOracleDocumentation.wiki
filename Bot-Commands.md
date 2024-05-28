@@ -79,5 +79,9 @@ Pulls SEC filings for the provided ticker over the last DAYS days. If the ALL pa
 
 ![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/e00e62d0-ae74-4ae7-8bf0-cfddf7c98d03)
 
+### /compliance {TICKER}
+Checks if there are any compliance issues for the provided ticker.
+
+![image](https://github.com/Nath5/FrogOracleDocumentation/assets/6063053/95b82f98-17fe-4e9c-ace3-330f91ccf4c9)
 
 
